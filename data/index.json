@@ -1,0 +1,206 @@
+[
+ {
+  "state": "AK",
+  "count": 22
+ },
+ {
+  "state": "AL",
+  "count": 69
+ },
+ {
+  "state": "AR",
+  "count": 41
+ },
+ {
+  "state": "AZ",
+  "count": 106
+ },
+ {
+  "state": "CA",
+  "count": 652
+ },
+ {
+  "state": "CO",
+  "count": 137
+ },
+ {
+  "state": "CT",
+  "count": 67
+ },
+ {
+  "state": "DC",
+  "count": 28
+ },
+ {
+  "state": "DE",
+  "count": 15
+ },
+ {
+  "state": "FL",
+  "count": 417
+ },
+ {
+  "state": "GA",
+  "count": 144
+ },
+ {
+  "state": "HI",
+  "count": 30
+ },
+ {
+  "state": "IA",
+  "count": 58
+ },
+ {
+  "state": "ID",
+  "count": 33
+ },
+ {
+  "state": "IL",
+  "count": 204
+ },
+ {
+  "state": "IN",
+  "count": 103
+ },
+ {
+  "state": "KS",
+  "count": 52
+ },
+ {
+  "state": "KY",
+  "count": 52
+ },
+ {
+  "state": "LA",
+  "count": 44
+ },
+ {
+  "state": "MA",
+  "count": 118
+ },
+ {
+  "state": "MD",
+  "count": 119
+ },
+ {
+  "state": "ME",
+  "count": 19
+ },
+ {
+  "state": "MI",
+  "count": 125
+ },
+ {
+  "state": "MN",
+  "count": 141
+ },
+ {
+  "state": "MO",
+  "count": 95
+ },
+ {
+  "state": "MS",
+  "count": 36
+ },
+ {
+  "state": "MT",
+  "count": 23
+ },
+ {
+  "state": "NC",
+  "count": 147
+ },
+ {
+  "state": "ND",
+  "count": 13
+ },
+ {
+  "state": "NE",
+  "count": 39
+ },
+ {
+  "state": "NH",
+  "count": 14
+ },
+ {
+  "state": "NJ",
+  "count": 177
+ },
+ {
+  "state": "NM",
+  "count": 57
+ },
+ {
+  "state": "NV",
+  "count": 50
+ },
+ {
+  "state": "NY",
+  "count": 263
+ },
+ {
+  "state": "OH",
+  "count": 176
+ },
+ {
+  "state": "OK",
+  "count": 53
+ },
+ {
+  "state": "OR",
+  "count": 134
+ },
+ {
+  "state": "PA",
+  "count": 167
+ },
+ {
+  "state": "RI",
+  "count": 23
+ },
+ {
+  "state": "SC",
+  "count": 79
+ },
+ {
+  "state": "SD",
+  "count": 28
+ },
+ {
+  "state": "TN",
+  "count": 116
+ },
+ {
+  "state": "TX",
+  "count": 360
+ },
+ {
+  "state": "UT",
+  "count": 62
+ },
+ {
+  "state": "VA",
+  "count": 149
+ },
+ {
+  "state": "VT",
+  "count": 10
+ },
+ {
+  "state": "WA",
+  "count": 171
+ },
+ {
+  "state": "WI",
+  "count": 145
+ },
+ {
+  "state": "WV",
+  "count": 18
+ },
+ {
+  "state": "WY",
+  "count": 16
+ }
+]
